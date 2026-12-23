@@ -9,3 +9,6 @@ alias po="git push origin"
 alias npc="npm run precommit"
 alias dev="npm run dev"
 alias nb="npm run build"
+
+# docker
+alias box="sbx run --clone opencode ."
